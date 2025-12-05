@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Desktop\\test\\autorun\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|c:\\users\\user\\desktop\\test\\autorun\\autorun\\testitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|solutionrelative:autorun\\testitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|c:\\users\\user\\desktop\\test\\autorun\\autorun\\testengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|solutionrelative:autorun\\testengine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|solutionrelative:autorun\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|c:\\users\\user\\desktop\\test\\autorun\\autorun\\testresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|solutionrelative:autorun\\testresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|solutionrelative:autorun\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|solutionrelative:autorun\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|c:\\users\\user\\desktop\\test\\autorun\\autorun\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{52432C2A-B0B9-4061-92E0-62DBD168C474}|autorun\\autorun.csproj|solutionrelative:autorun\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TestItem.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\TestItem.cs",
+              "RelativeDocumentMoniker": "autorun\\TestItem.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\TestItem.cs",
+              "RelativeToolTip": "autorun\\TestItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:25:16.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\Form1.cs",
+              "RelativeDocumentMoniker": "autorun\\Form1.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\Form1.cs",
+              "RelativeToolTip": "autorun\\Form1.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvxcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T08:18:02.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "autorun\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\Form1.Designer.cs",
+              "RelativeToolTip": "autorun\\Form1.Designer.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAJoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:46:51.069Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TestEngine.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\TestEngine.cs",
+              "RelativeDocumentMoniker": "autorun\\TestEngine.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\TestEngine.cs",
+              "RelativeToolTip": "autorun\\TestEngine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:42:52.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestResult.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\TestResult.cs",
+              "RelativeDocumentMoniker": "autorun\\TestResult.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\TestResult.cs",
+              "RelativeToolTip": "autorun\\TestResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:40:34.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\Program.cs",
+              "RelativeDocumentMoniker": "autorun\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\Program.cs",
+              "RelativeToolTip": "autorun\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:30:33.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Form1.cs [\u8A2D\u8A08]",
+              "DocumentMoniker": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\Form1.cs",
+              "RelativeDocumentMoniker": "autorun\\Form1.cs",
+              "ToolTip": "C:\\Users\\USER\\Desktop\\test\\autorun\\autorun\\Form1.cs [\u8A2D\u8A08]",
+              "RelativeToolTip": "autorun\\Form1.cs [\u8A2D\u8A08]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-05T07:17:49.227Z",
+              "EditorCaption": " [\u8A2D\u8A08]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
